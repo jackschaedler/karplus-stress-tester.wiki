@@ -1,4 +1,4 @@
-Here's a place to collect some findings on how `karplus-stress-tester` behaves in different browsers, on different devices. This will grow as the page is tested in more browsers and devices.
+Here's a place to collect some findings on how `karplus-stress-tester` behaves in different browsers, on different devices. This will grow as the page is tested in more contexts.
 
 
 ## Findings/impressions from 28/5/2020
